@@ -6,6 +6,6 @@ df = pd.DataFrame({
     'Name': ['Olga', 'Maks', 'Slava'],
     'Age': [33, 23, 45]
 })
-print(df)
+#print(df)
 sns.barplot(data=df,x='Name', y='Age')
 plt.show()
